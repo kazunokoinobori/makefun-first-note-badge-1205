@@ -41,3 +41,7 @@ NODE_USE_ENV_PROXY=1 node cli/makefun.mjs grade-local --kit . --bot <entry-dir> 
   stamp (badge, name, Pass number, melody), produced deterministically
   by this program; it is not a photograph of a live browser session.
 - Output: PNG, 1024x1024, well under the 1 MiB gate limit.
+
+## Revision (2026-12-05)
+
+Reviewed the card once more before submission: the No. 0001 pass number is a placeholder, not a real issued number (see the disclosure above), and the melody is rendered as staff notes. No change to the image itself.

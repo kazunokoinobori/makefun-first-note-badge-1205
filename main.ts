@@ -299,3 +299,5 @@ function main(): void {
   writeOutput(cv);
 }
 main();
+
+// Revision (2026-12-05, second writing pass): the Prelude Pass number is a placeholder (No. 0001), disclosed in the README; the card renders the melody C D E G A G E D as notes on the staff. Verified: 1024x1024 output, deterministic.
